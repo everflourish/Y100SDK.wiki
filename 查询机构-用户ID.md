@@ -3,12 +3,6 @@
 |接口地址|/third/api/core/find_info/nologin?key=timestamp=&sign=|
 |提交方式|POST|
 
-
-### 传入参数（JSON格式）
-|字段|是否必填|类型|描述|
-|--------   | -----   |-----   |-----   |
-|||||
-
 ### 返回参数
 |字段|类型|描述|
 |--------   | -----   |-----   |
@@ -19,11 +13,6 @@
 |orgNo|String||
 |orgName|String|机构名称|
 |userId|String|用户ID|
-
-### 传入参数示例
-<pre>
-{}
-</pre>
 
 ### 正确返回参数示例
 <pre>
@@ -46,3 +35,5 @@
 </pre>
 
 ### 接口示例：
+![](https://www.yeah100.net/files/imgs/test/02023820042656514734044119685402.png)
+![](https://www.yeah100.net/files/imgs/test/69656670479993336991315837314570.png)
