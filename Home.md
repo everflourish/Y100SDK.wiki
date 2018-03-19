@@ -23,19 +23,17 @@
 12.[修改单个学生](https://github.com/everflourish/Y100SDK/wiki/%E4%BF%AE%E6%94%B9%E5%8D%95%E4%B8%AA%E5%AD%A6%E7%94%9F)<br/>
 13.[删除单个学生](https://github.com/everflourish/Y100SDK/wiki/%E5%88%A0%E9%99%A4%E5%8D%95%E4%B8%AA%E5%AD%A6%E7%94%9F)
 <br/>
-14.[修改老师的默认机构](https://github.com/everflourish/Y100SDK/wiki/%E4%BF%AE%E6%94%B9%E8%80%81%E5%B8%88%E7%9A%84%E9%BB%98%E8%AE%A4%E6%9C%BA%E6%9E%84)
+14.[添加老师账号](https://github.com/everflourish/Y100SDK/wiki/%E6%B7%BB%E5%8A%A0%E8%80%81%E5%B8%88%E8%B4%A6%E5%8F%B7)
 <br/>
-15.[添加老师账号](https://github.com/everflourish/Y100SDK/wiki/%E6%B7%BB%E5%8A%A0%E8%80%81%E5%B8%88%E8%B4%A6%E5%8F%B7)
+15.[机构删除教师](https://github.com/everflourish/Y100SDK/wiki/%E6%9C%BA%E6%9E%84%E5%88%A0%E9%99%A4%E6%95%99%E5%B8%88)
 <br/>
-16.[机构删除教师](https://github.com/everflourish/Y100SDK/wiki/%E6%9C%BA%E6%9E%84%E5%88%A0%E9%99%A4%E6%95%99%E5%B8%88)
+16.[添加老师机构](https://github.com/everflourish/Y100SDK/wiki/%E6%B7%BB%E5%8A%A0%E8%80%81%E5%B8%88%E6%9C%BA%E6%9E%84)
 <br/>
-17.[添加老师机构](https://github.com/everflourish/Y100SDK/wiki/%E6%B7%BB%E5%8A%A0%E8%80%81%E5%B8%88%E6%9C%BA%E6%9E%84)
+17.[修改老师的默认机构](https://github.com/everflourish/Y100SDK/wiki/%E4%BF%AE%E6%94%B9%E8%80%81%E5%B8%88%E7%9A%84%E9%BB%98%E8%AE%A4%E6%9C%BA%E6%9E%84)
 <br/>
-18.[修改老师的默认机构](https://github.com/everflourish/Y100SDK/wiki/%E4%BF%AE%E6%94%B9%E8%80%81%E5%B8%88%E7%9A%84%E9%BB%98%E8%AE%A4%E6%9C%BA%E6%9E%84)
+18.[获取考试列表](https://github.com/everflourish/Y100SDK/wiki/%E8%8E%B7%E5%8F%96%E8%80%83%E8%AF%95%E5%88%97%E8%A1%A8)
 <br/>
-19.[获取考试列表](https://github.com/everflourish/Y100SDK/wiki/%E8%8E%B7%E5%8F%96%E8%80%83%E8%AF%95%E5%88%97%E8%A1%A8)
-<br/>
-[加载考生列表接口](https://github.com/everflourish/Y100SDK/wiki/%E5%8A%A0%E8%BD%BD%E8%80%83%E7%94%9F%E5%88%97%E8%A1%A8%E6%8E%A5%E5%8F%A3)
+19.[加载考生列表接口](https://github.com/everflourish/Y100SDK/wiki/%E5%8A%A0%E8%BD%BD%E8%80%83%E7%94%9F%E5%88%97%E8%A1%A8%E6%8E%A5%E5%8F%A3)
 <br/>
 20.[加载单个学生数据](https://github.com/everflourish/Y100SDK/wiki/%E5%8A%A0%E8%BD%BD%E5%8D%95%E4%B8%AA%E5%AD%A6%E7%94%9F%E6%95%B0%E6%8D%AE)
 
