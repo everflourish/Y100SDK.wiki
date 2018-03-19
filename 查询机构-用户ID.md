@@ -10,8 +10,8 @@
 |resultCode|Varchar(32)|判断接口状态返回值<br>000000I：接口调用成功<br>999999E：系统异常|
 |以下字段只有在resultCode=000000I时才返回|
 |orgs|数组|查询数据|
-|orgId|int||
-|orgNo|String||
+|orgId|int|机构ID|
+|orgNo|String|机构编号|
 |orgName|String|机构名称|
 |userId|String|用户ID|
 
