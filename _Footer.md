@@ -1,1 +1,1 @@
-https://www.yeah100.net/files/imgs/test/21476665754662978491912074508309.png
+![](https://www.yeah100.net/files/imgs/test/21476665754662978491912074508309.png)
