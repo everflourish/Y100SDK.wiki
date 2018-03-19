@@ -36,4 +36,4 @@
 
 ### 接口示例：
 ![](https://www.yeah100.net/files/imgs/test/24997995998930763603635166417193.png)
-![](https://www.yeah100.net/files/imgs/test/69656670479993336991315837314570.png)
+
