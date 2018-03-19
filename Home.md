@@ -33,11 +33,9 @@
 <br/>
 18.[修改老师的默认机构](https://github.com/everflourish/Y100SDK/wiki/%E4%BF%AE%E6%94%B9%E8%80%81%E5%B8%88%E7%9A%84%E9%BB%98%E8%AE%A4%E6%9C%BA%E6%9E%84)
 <br/>
-
 19.[获取考试列表](https://github.com/everflourish/Y100SDK/wiki/%E8%8E%B7%E5%8F%96%E8%80%83%E8%AF%95%E5%88%97%E8%A1%A8)
 <br/>
 [加载考生列表接口](https://github.com/everflourish/Y100SDK/wiki/%E5%8A%A0%E8%BD%BD%E8%80%83%E7%94%9F%E5%88%97%E8%A1%A8%E6%8E%A5%E5%8F%A3)
 <br/>
 20.[加载单个学生数据](https://github.com/everflourish/Y100SDK/wiki/%E5%8A%A0%E8%BD%BD%E5%8D%95%E4%B8%AA%E5%AD%A6%E7%94%9F%E6%95%B0%E6%8D%AE)
-<br/>
 
