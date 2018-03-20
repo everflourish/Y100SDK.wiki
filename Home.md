@@ -1,4 +1,4 @@
-1.[接口规则](https://github.com/everflourish/Y100SDK/wiki/%E6%8E%A5%E5%8F%A3%E8%A7%84%E5%88%99)
+1.[接口地址和规则](https://github.com/everflourish/Y100SDK/wiki/%E6%8E%A5%E5%8F%A3%E8%A7%84%E5%88%99)
 <br/>
 2.[创建第三方账号](https://github.com/everflourish/Y100SDK/wiki/%E5%88%9B%E5%BB%BA%E7%AC%AC%E4%B8%89%E6%96%B9%E8%B4%A6%E5%8F%B7)
 <br/>
