@@ -41,4 +41,4 @@
 <br/>
 22.[加载单个学生考试列表](https://github.com/everflourish/Y100SDK/wiki/%E5%8A%A0%E8%BD%BD%E5%8D%95%E4%B8%AA%E5%AD%A6%E7%94%9F%E8%80%83%E8%AF%95%E5%88%97%E8%A1%A8)
 <br/>
-23.[获取题型接口](https://github.com/everflourish/Y100SDK/wiki/%E8%87%AA%E5%8A%A8%E7%99%BB%E5%BD%95)
+23.[获取题型接口](https://github.com/everflourish/Y100SDK/wiki/%E8%8E%B7%E5%8F%96%E9%A2%98%E5%9E%8B%E6%8E%A5%E5%8F%A3)
