@@ -35,7 +35,7 @@
 <br/>
 19.[加载考生列表接口](https://github.com/everflourish/Y100SDK/wiki/%E5%8A%A0%E8%BD%BD%E8%80%83%E7%94%9F%E5%88%97%E8%A1%A8%E6%8E%A5%E5%8F%A3)
 <br/>
-20.[加载单个学生数据](https://github.com/everflourish/Y100SDK/wiki/%E5%8A%A0%E8%BD%BD%E5%8D%95%E4%B8%AA%E5%AD%A6%E7%94%9F%E6%95%B0%E6%8D%AE)
+20.[加载单个学生数据（可用）](https://github.com/everflourish/Y100SDK/wiki/%E5%8A%A0%E8%BD%BD%E5%8D%95%E4%B8%AA%E5%AD%A6%E7%94%9F%E6%95%B0%E6%8D%AE)
 <br/>
 21.[自动登录](https://github.com/everflourish/Y100SDK/wiki/%E8%87%AA%E5%8A%A8%E7%99%BB%E5%BD%95)
 <br/>
@@ -44,3 +44,5 @@
 23.[获取题型接口](https://github.com/everflourish/Y100SDK/wiki/%E8%8E%B7%E5%8F%96%E9%A2%98%E5%9E%8B%E6%8E%A5%E5%8F%A3)
 <br/>
 24.[获取各题题目图片接口](https://github.com/everflourish/Y100SDK/wiki/%E5%90%84%E9%A2%98%E9%A2%98%E7%9B%AE%E5%9B%BE%E7%89%87)
+<br/>
+24.[主观题分析：题号、满分、最高分、最低分、平均分、得分率(可用)](https://github.com/everflourish/Y100SDK/wiki/%E4%B8%BB%E8%A7%82%E9%A2%98%E5%88%86%E6%9E%90%EF%BC%9A%E9%A2%98%E5%8F%B7%E3%80%81%E6%BB%A1%E5%88%86%E3%80%81%E6%9C%80%E9%AB%98%E5%88%86%E3%80%81%E6%9C%80%E4%BD%8E%E5%88%86%E3%80%81%E5%B9%B3%E5%9D%87%E5%88%86%E3%80%81%E5%BE%97%E5%88%86%E7%8E%87/(%E5%8F%AF%E7%94%A8/))
