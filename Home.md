@@ -44,5 +44,5 @@
 23.[获取题型接口](https://github.com/everflourish/Y100SDK/wiki/%E8%8E%B7%E5%8F%96%E9%A2%98%E5%9E%8B%E6%8E%A5%E5%8F%A3)
 <br/>
 24.[获取各题题目图片接口](https://github.com/everflourish/Y100SDK/wiki/%E5%90%84%E9%A2%98%E9%A2%98%E7%9B%AE%E5%9B%BE%E7%89%87)
-25.[考试分数、班排名、总排名、平均分、最高分、最低分、曲线图(可用)]
-(https://github.com/everflourish/Y100SDK/wiki/%E8%80%83%E8%AF%95%E5%88%86%E6%95%B0%E3%80%81%E7%8F%AD%E6%8E%92%E5%90%8D%E3%80%81%E6%80%BB%E6%8E%92%E5%90%8D%E3%80%81%E5%B9%B3%E5%9D%87%E5%88%86%E3%80%81%E6%9C%80%E9%AB%98%E5%88%86%E3%80%81%E6%9C%80%E4%BD%8E%E5%88%86%E3%80%81%E6%9B%B2%E7%BA%BF%E5%9B%BE(%E5%8F%AF%E7%94%A8))
+<br/>
+24.[考试分数、班排名、总排名、平均分、最高分、最低分、曲线图(可用)](https://github.com/everflourish/Y100SDK/wiki/%E8%80%83%E8%AF%95%E5%88%86%E6%95%B0%E3%80%81%E7%8F%AD%E6%8E%92%E5%90%8D%E3%80%81%E6%80%BB%E6%8E%92%E5%90%8D%E3%80%81%E5%B9%B3%E5%9D%87%E5%88%86%E3%80%81%E6%9C%80%E9%AB%98%E5%88%86%E3%80%81%E6%9C%80%E4%BD%8E%E5%88%86%E3%80%81%E6%9B%B2%E7%BA%BF%E5%9B%BE(%E5%8F%AF%E7%94%A8))
